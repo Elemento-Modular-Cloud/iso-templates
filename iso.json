@@ -438,7 +438,7 @@
     "os_family": "linux",
     "os_flavour": "fedora",
     "os_version": "45-workstation",
-    "libosinfo_id": "http://fedoraproject.org/fedora/44"
+    "libosinfo_id": "http://fedoraproject.org/fedora/45"
   },
   {
     "name": "Fedora Silverblue",
@@ -465,7 +465,7 @@
     "os_family": "linux",
     "os_flavour": "fedora",
     "os_version": "45-server",
-    "libosinfo_id": "http://fedoraproject.org/fedora/44"
+    "libosinfo_id": "http://fedoraproject.org/fedora/45"
   },
   {
     "name": "OpenBSD",
@@ -501,6 +501,6 @@
     "os_family": "linux",
     "os_flavour": "alpine",
     "os_version": "3.25.0",
-    "libosinfo_id": "http://alpinelinux.org/alpinelinux/3.24"
+    "libosinfo_id": "http://alpinelinux.org/alpinelinux/3.25"
   }
 ]
