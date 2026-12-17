@@ -262,6 +262,15 @@
   },
   {
     "name": "Mint",
+    "iso_url": "https://linuxmint.mirror.garr.it/linuxmint/iso/stable/27/linuxmint-27-cinnamon-64bit.iso",
+    "help": "",
+    "os_family": "linux",
+    "os_flavour": "mint",
+    "os_version": "27-cinnamon",
+    "libosinfo_id": null
+  },
+  {
+    "name": "Mint",
     "iso_url": "https://linuxmint.mirror.garr.it/linuxmint/iso/stable/22.3/linuxmint-22.3-mate-64bit.iso",
     "help": "",
     "os_family": "linux",
@@ -271,11 +280,29 @@
   },
   {
     "name": "Mint",
+    "iso_url": "https://linuxmint.mirror.garr.it/linuxmint/iso/stable/27/linuxmint-27-mate-64bit.iso",
+    "help": "",
+    "os_family": "linux",
+    "os_flavour": "mint",
+    "os_version": "27-mate",
+    "libosinfo_id": null
+  },
+  {
+    "name": "Mint",
     "iso_url": "https://linuxmint.mirror.garr.it/linuxmint/iso/stable/22.3/linuxmint-22.3-xfce-64bit.iso",
     "help": "",
     "os_family": "linux",
     "os_flavour": "mint",
     "os_version": "22.3-xfce",
+    "libosinfo_id": null
+  },
+  {
+    "name": "Mint",
+    "iso_url": "https://linuxmint.mirror.garr.it/linuxmint/iso/stable/27/linuxmint-27-xfce-64bit.iso",
+    "help": "",
+    "os_family": "linux",
+    "os_flavour": "mint",
+    "os_version": "27-xfce",
     "libosinfo_id": null
   },
   {
@@ -496,11 +523,11 @@
   },
   {
     "name": "AlpineLinux",
-    "iso_url": "https://alpinelinux.mirror.garr.it/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso",
+    "iso_url": "https://alpinelinux.mirror.garr.it/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso",
     "help": "",
     "os_family": "linux",
     "os_flavour": "alpine",
-    "os_version": "3.25.0",
+    "os_version": "3.25.1",
     "libosinfo_id": "http://alpinelinux.org/alpinelinux/3.25"
   }
 ]

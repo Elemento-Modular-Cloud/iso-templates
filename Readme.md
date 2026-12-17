@@ -38,8 +38,11 @@ Repository with *.iso* images list for AtomOS
 | Pop!_OS | 26.04-nvidia | ✅ |
 | Mint | lmde-7 | ✅ |
 | Mint | 22.3-cinnamon | ✅ |
+| Mint | 27-cinnamon | ✅ |
 | Mint | 22.3-mate | ✅ |
+| Mint | 27-mate | ✅ |
 | Mint | 22.3-xfce | ✅ |
+| Mint | 27-xfce | ✅ |
 | AlmaLinux | 9.9.latest-boot-x86_64 | ✅ |
 | AlmaLinux | 9.9.latest-minimal-x86_64 | ✅ |
 | AlmaLinux | 10.3.latest-boot-x86_64 | ✅ |
@@ -64,7 +67,7 @@ Repository with *.iso* images list for AtomOS
 | OpenBSD | 7.9 | ✅ |
 | OpenBSD | 8.0 | ✅ |
 | AlpineLinux | 3.24.4 | ✅ |
-| AlpineLinux | 3.25.0 | ✅ |
+| AlpineLinux | 3.25.1 | ✅ |
 | Virtio | — | ✅ |
 | Virtio | — | ✅ |
 | Netboot.xyz | — | ✅ |
